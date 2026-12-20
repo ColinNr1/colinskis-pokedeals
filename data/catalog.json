@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:42:15+00:00",
+  "generated_at": "2026-12-20T20:06:50+00:00",
   "products": [
     {
       "id": "chaos-half",
@@ -20,7 +20,7 @@
           "ship": "Free delivery over €25",
           "note": "Factory sealed, 18 packs. Page says in stock and ships in 2–4 days.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:41:39+00:00",
+          "last_checked": "2026-12-20T20:06:13+00:00",
           "scan_status": "redirected_non_product_url"
         },
         {
@@ -30,7 +30,7 @@
           "ship": "Free delivery over €25",
           "note": "Add-to-cart listing; prices include VAT.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:41:40+00:00",
+          "last_checked": "2026-12-20T20:06:13+00:00",
           "scan_status": "fetch_error"
         },
         {
@@ -40,7 +40,7 @@
           "ship": "Free delivery over €250",
           "note": "English category; Add to basket when checked.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:41:42+00:00",
+          "last_checked": "2026-12-20T20:06:15+00:00",
           "scan_status": "fetch_error"
         }
       ],
@@ -65,7 +65,7 @@
           "ship": "Free delivery over €25",
           "note": "Product block says in stock / ships in 2–4 days, but the FAQ on the same page still describes Pitch Black as delayed preorder. Verify before checkout.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:41:42+00:00",
+          "last_checked": "2026-12-20T20:06:16+00:00",
           "scan_status": "ok"
         },
         {
@@ -75,7 +75,7 @@
           "ship": "Free delivery over €25",
           "note": "Add-to-cart listing when checked.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:41:42+00:00",
+          "last_checked": "2026-12-20T20:06:16+00:00",
           "scan_status": "fetch_error"
         }
       ],
@@ -100,7 +100,7 @@
           "ship": "Free delivery over €25",
           "note": "Product block says in stock / ships in 2–4 days, but the FAQ on the same page still describes Pitch Black as delayed preorder. Verify before checkout.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:41:43+00:00",
+          "last_checked": "2026-12-20T20:06:16+00:00",
           "scan_status": "ok"
         },
         {
@@ -110,7 +110,7 @@
           "ship": "Free delivery over €50; 2–3 days",
           "note": "In stock.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:41:45+00:00",
+          "last_checked": "2026-12-20T20:06:18+00:00",
           "scan_status": "fetch_error"
         }
       ],
@@ -135,7 +135,7 @@
           "ship": "Free delivery over €25",
           "note": "In stock; ships in 2–4 days.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:41:45+00:00",
+          "last_checked": "2026-12-20T20:06:19+00:00",
           "scan_status": "fetch_error"
         }
       ],
@@ -160,7 +160,7 @@
           "ship": "Free delivery over €50; 2–3 days",
           "note": "In stock.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:41:50+00:00",
+          "last_checked": "2026-12-20T20:06:25+00:00",
           "scan_status": "ok"
         }
       ],
@@ -185,7 +185,7 @@
           "ship": "Free delivery over €50",
           "note": "In-stock local listing.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:41:51+00:00",
+          "last_checked": "2026-12-20T20:06:26+00:00",
           "scan_status": "fetch_error"
         }
       ],
@@ -210,7 +210,7 @@
           "ship": "Free delivery over €50; 2–3 days",
           "note": "In stock on 19 Aug 2026.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:41:52+00:00",
+          "last_checked": "2026-12-20T20:06:28+00:00",
           "scan_status": "fetch_error"
         }
       ],
@@ -235,7 +235,7 @@
           "ship": "Free delivery over €25",
           "note": "Add-to-cart listing when checked.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:41:52+00:00",
+          "last_checked": "2026-12-20T20:06:28+00:00",
           "scan_status": "fetch_error"
         }
       ],
@@ -260,7 +260,7 @@
           "ship": "Free delivery over €250",
           "note": "English; Add to basket.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:41:53+00:00",
+          "last_checked": "2026-12-20T20:06:28+00:00",
           "scan_status": "ok"
         },
         {
@@ -270,7 +270,7 @@
           "ship": "Free delivery over €25",
           "note": "Add to cart.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:41:53+00:00",
+          "last_checked": "2026-12-20T20:06:29+00:00",
           "scan_status": "fetch_error"
         },
         {
@@ -280,7 +280,7 @@
           "ship": "Check checkout",
           "note": "Add to cart on 19 Aug 2026. Category page does not explicitly state language; verify English before buying.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:41:53+00:00",
+          "last_checked": "2026-12-20T20:06:29+00:00",
           "scan_status": "fetch_error"
         }
       ],
@@ -305,7 +305,7 @@
           "ship": "Free delivery over €250",
           "note": "English; Add to basket.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:41:53+00:00",
+          "last_checked": "2026-12-20T20:06:29+00:00",
           "scan_status": "ok"
         }
       ],
@@ -330,7 +330,7 @@
           "ship": "Check checkout",
           "note": "Add-to-cart listing. Exotique does not state product language on the category page; verify English before buying.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:41:54+00:00",
+          "last_checked": "2026-12-20T20:06:29+00:00",
           "scan_status": "fetch_error"
         }
       ],
@@ -355,7 +355,7 @@
           "ship": "Free delivery over €50",
           "note": "In-stock local listing.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:41:54+00:00",
+          "last_checked": "2026-12-20T20:06:30+00:00",
           "scan_status": "ok"
         },
         {
@@ -365,7 +365,7 @@
           "ship": "Free delivery over €50; 2–3 days",
           "note": "In stock on 19 Aug 2026.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:41:55+00:00",
+          "last_checked": "2026-12-20T20:06:31+00:00",
           "scan_status": "fetch_error"
         }
       ],
@@ -390,7 +390,7 @@
           "ship": "Free delivery over €25",
           "note": "ONE PER PERSON shown directly in the product title.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:41:56+00:00",
+          "last_checked": "2026-12-20T20:06:31+00:00",
           "scan_status": "fetch_error"
         }
       ],
@@ -415,7 +415,7 @@
           "ship": "Free delivery over €50",
           "note": "In-stock local listing.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:41:56+00:00",
+          "last_checked": "2026-12-20T20:06:33+00:00",
           "scan_status": "ok"
         }
       ],
@@ -440,7 +440,7 @@
           "ship": "Free delivery over €50",
           "note": "In-stock local listing.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:41:56+00:00",
+          "last_checked": "2026-12-20T20:06:34+00:00",
           "scan_status": "ok"
         }
       ],
@@ -465,7 +465,7 @@
           "ship": "Free delivery over €50",
           "note": "In-stock local listing.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:41:56+00:00",
+          "last_checked": "2026-12-20T20:06:36+00:00",
           "scan_status": "ok"
         }
       ],
@@ -490,7 +490,7 @@
           "ship": "Free delivery over €50",
           "note": "In-stock local listing.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:41:57+00:00",
+          "last_checked": "2026-12-20T20:06:37+00:00",
           "scan_status": "fetch_error"
         }
       ],
@@ -515,7 +515,7 @@
           "ship": "Free delivery over €25",
           "note": "Add to cart.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:41:57+00:00",
+          "last_checked": "2026-12-20T20:06:37+00:00",
           "scan_status": "fetch_error"
         }
       ],
@@ -540,7 +540,7 @@
           "ship": "Free delivery over €25",
           "note": "Add to cart.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:41:57+00:00",
+          "last_checked": "2026-12-20T20:06:37+00:00",
           "scan_status": "fetch_error"
         },
         {
@@ -550,7 +550,7 @@
           "ship": "Free delivery over €50; 2–3 days",
           "note": "In stock.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:41:58+00:00",
+          "last_checked": "2026-12-20T20:06:39+00:00",
           "scan_status": "fetch_error"
         }
       ],
@@ -575,7 +575,7 @@
           "ship": "Free delivery over €50; 2–3 days",
           "note": "In stock.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:42:02+00:00",
+          "last_checked": "2026-12-20T20:06:39+00:00",
           "scan_status": "ok"
         }
       ],
@@ -604,7 +604,7 @@
           "ship": "Free delivery over €25",
           "note": "Pawmot premium checklane; Add to cart.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:42:03+00:00",
+          "last_checked": "2026-12-20T20:06:39+00:00",
           "scan_status": "fetch_error"
         },
         {
@@ -614,7 +614,7 @@
           "ship": "Free delivery over €50",
           "note": "Selectable variants; available listing.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:42:03+00:00",
+          "last_checked": "2026-12-20T20:06:40+00:00",
           "scan_status": "ok"
         }
       ],
@@ -639,7 +639,7 @@
           "ship": "Free delivery over €250",
           "note": "English; Add to basket.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:42:03+00:00",
+          "last_checked": "2026-12-20T20:06:40+00:00",
           "scan_status": "ok"
         }
       ],
@@ -664,7 +664,7 @@
           "ship": "Free delivery over €250",
           "note": "English; Add to basket.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:42:04+00:00",
+          "last_checked": "2026-12-20T20:06:41+00:00",
           "scan_status": "ok"
         }
       ],
@@ -689,7 +689,7 @@
           "ship": "Free delivery over €250",
           "note": "English; Add to basket.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:42:04+00:00",
+          "last_checked": "2026-12-20T20:06:41+00:00",
           "scan_status": "ok"
         }
       ],
@@ -714,7 +714,7 @@
           "ship": "Free delivery over €250",
           "note": "English; Add to basket.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:42:06+00:00",
+          "last_checked": "2026-12-20T20:06:43+00:00",
           "scan_status": "fetch_error"
         }
       ],
@@ -739,7 +739,7 @@
           "ship": "Free delivery over €25",
           "note": "Add to cart.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:42:06+00:00",
+          "last_checked": "2026-12-20T20:06:43+00:00",
           "scan_status": "fetch_error"
         },
         {
@@ -749,7 +749,7 @@
           "ship": "Free delivery over €50; 2–3 days",
           "note": "Generic World Championships Deck 2024 listing; exact deck variant not specified.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:42:10+00:00",
+          "last_checked": "2026-12-20T20:06:44+00:00",
           "scan_status": "ok"
         }
       ],
@@ -778,7 +778,7 @@
           "ship": "Free delivery over €50; 2–3 days",
           "note": "In stock.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:42:12+00:00",
+          "last_checked": "2026-12-20T20:06:45+00:00",
           "scan_status": "fetch_error"
         }
       ]
@@ -802,7 +802,7 @@
           "ship": "Free delivery over €50; 2–3 days",
           "note": "In stock.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:42:13+00:00",
+          "last_checked": "2026-12-20T20:06:47+00:00",
           "scan_status": "fetch_error"
         }
       ]
@@ -826,7 +826,7 @@
           "ship": "Free delivery over €50",
           "note": "Add to cart on 19 Aug 2026.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:42:13+00:00",
+          "last_checked": "2026-12-20T20:06:48+00:00",
           "scan_status": "ok"
         }
       ]
@@ -850,7 +850,7 @@
           "ship": "Free delivery over €50; 2–3 days",
           "note": "In stock.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:42:15+00:00",
+          "last_checked": "2026-12-20T20:06:49+00:00",
           "scan_status": "fetch_error"
         }
       ]
@@ -874,7 +874,7 @@
           "ship": "Free delivery over €50",
           "note": "Selectable variants; add to cart.",
           "direct_product_url": true,
-          "last_checked": "2026-12-20T15:42:15+00:00",
+          "last_checked": "2026-12-20T20:06:50+00:00",
           "scan_status": "ok"
         }
       ]
